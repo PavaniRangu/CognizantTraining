@@ -1,0 +1,3 @@
+Hello everyone 
+Currently I am working at cognizant and I am curretly undergoing training at cognizant in the domain of Quality engineer with selenium automation.
+I will be uploading all the handson and assignments on manual testing and selenium automation.
